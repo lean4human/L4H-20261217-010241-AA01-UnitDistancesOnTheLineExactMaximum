@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010241-AA01-UnitDistancesOnTheLineExactMaximum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "328dd0e37ae14774c7e726df4869032ec9387e42b17f39cd85988d3832812b6e",
+      "source": {
+        "revision": "ccdd69bdf5d5c8893300a0de31c78d481bd80698",
+        "path": "README.md",
+        "sha256": "d702d1093b964cdc1bfcb32f2baf13fc358a3632b0636ba9690476dc27cf942a",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 103, the sentence beginning ‘Trivially’ immediately after the definition of maximum distance multiplicity",
+        "prior_credit": "Erdős states the exact result. An equally spaced progression attains it, and each point other than the maximum has at most one point one unit to its right."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $n$, $f_1(n)=n-1$.",
+          "title": "Exact maximum number of unit distances on the line",
+          "value": "Formalization gives the complete answer in dimension one."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，都有 $f_1(n)=n-1$。",
+          "title": "实直线上的单位距离数的精确最大值",
+          "value": "形式化给出一维情形的完整答案。"
+        }
+      }
+    }
+  }
 }
